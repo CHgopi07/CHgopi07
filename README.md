@@ -1,7 +1,6 @@
 # Hi, I'm Gopi 👋
 
-**Generative AI Engineer & SDE** focused on LLM Orchestration, Autonomous Multi-Agent Systems, and RAG Architectures.
-
+Actively seeking AI/ML & SDE Internships | B.Tech ECE (Gen AI) '28 @ KL University
 ---
 
 ### 🛠️ Tech Stack & AI Ecosystem
